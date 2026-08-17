@@ -1,0 +1,116 @@
+{
+  "iletisim": {
+    "telefon": "0532 000 00 00",
+    "telefon_link": "+905320000000",
+    "whatsapp": "905320000000",
+    "eposta": "info@asalusta.com",
+    "merkez": "Kadıköy, İstanbul",
+    "calisma_saatleri": "Hafta içi 09:00–19:00"
+  },
+  "hero": {
+    "ust_baslik": "Montaj · Teknik Servis · Tadilat · Lojistik · Temizlik",
+    "baslik": "İhtiyacınız Olan Hizmeti, Tek Noktadan Çözüyoruz.",
+    "aciklama": "Montaj, teknik servis, tadilat, lojistik ve temizlik hizmetlerinde profesyonel çözümler sunuyoruz."
+  },
+  "hizmetler": [
+    {
+      "anahtar": "teknik",
+      "baslik": "Teknik Hizmetler",
+      "maddeler": [
+        "Kombi bakım & arıza servisi",
+        "Klima montajı & bakımı",
+        "Elektrik arıza & bakım",
+        "Su tesisatı müdahalesi",
+        "Beyaz eşya teknik servisi",
+        "Genel teknik bakım"
+      ]
+    },
+    {
+      "anahtar": "montaj",
+      "baslik": "Montaj & Kurulum",
+      "maddeler": [
+        "Mobilya montajı",
+        "Ofis ekipmanı kurulumu",
+        "Raf ve stand kurulumu",
+        "TV montajı",
+        "Makine ve ekipman kurulumu",
+        "Demontaj / yeniden montaj"
+      ]
+    },
+    {
+      "anahtar": "insaat",
+      "baslik": "İnşaat & Tadilat",
+      "maddeler": [
+        "Boya badana",
+        "Alçıpan & asma tavan",
+        "Zemin kaplama (parke / seramik)",
+        "Ofis & mağaza tadilatı",
+        "Kaba - ince inşaat işleri",
+        "Tesisat yenileme"
+      ]
+    },
+    {
+      "anahtar": "lojistik",
+      "baslik": "Taşımacılık & Lojistik",
+      "maddeler": [
+        "Ofis taşıma",
+        "Ev taşıma",
+        "Eşya nakliyesi",
+        "Depolama & yerleştirme",
+        "Şehirlerarası taşımacılık",
+        "Paketleme hizmeti"
+      ]
+    },
+    {
+      "anahtar": "temizlik",
+      "baslik": "Temizlik Hizmetleri",
+      "maddeler": [
+        "İnşaat sonrası temizlik",
+        "Ofis / işyeri temizliği",
+        "Periyodik temizlik",
+        "Cam & cephe temizliği",
+        "Taşınma sonrası temizlik",
+        "Halı & koltuk yıkama"
+      ]
+    }
+  ],
+  "tamamlanan_isler": [
+    {
+      "kategori": "Montaj",
+      "aciklama": "İstanbul'da mağaza ekipmanlarının kurulumu",
+      "gorsel": ""
+    },
+    {
+      "kategori": "Tadilat",
+      "aciklama": "Ofis yenileme çalışması",
+      "gorsel": ""
+    },
+    {
+      "kategori": "Lojistik",
+      "aciklama": "Ofis taşıma ve yerleşim operasyonu",
+      "gorsel": ""
+    },
+    {
+      "kategori": "Temizlik",
+      "aciklama": "İnşaat sonrası temizlik",
+      "gorsel": ""
+    }
+  ],
+  "yorumlar": [
+    {
+      "yorum": "Mağazamızın raf ve stant kurulumunu tek günde bitirdiler, ekip çok organizeydi.",
+      "isim": "Ayşe K.",
+      "unvan": "Mağaza Sahibi"
+    },
+    {
+      "yorum": "Kombi arızasına aynı gün geldiler, ek ücret çıkarmadılar. Gönül rahatlığıyla tavsiye ederim.",
+      "isim": "Serkan T.",
+      "unvan": "Ev Sahibi"
+    },
+    {
+      "yorum": "Ofis taşımamızı hafta sonu planlayıp pazartesi sabahı çalışır halde teslim ettiler.",
+      "isim": "Deniz Y.",
+      "unvan": "Operasyon Müdürü"
+    }
+  ]
+}
